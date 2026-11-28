@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+
+# Local configuration and generated private media
+.env
+backend/storage/
+backend/generated_audio/
+
+# Frontend dependencies, builds, and local Vite configuration
+node_modules/
+dist/
+*.tsbuildinfo
+frontend/**/.env
+frontend/**/.env.*
+!frontend/**/.env.example

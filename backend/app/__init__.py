@@ -1,0 +1,1 @@
+"""Namma Rakshane backend application."""
